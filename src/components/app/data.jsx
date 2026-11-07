@@ -5498,5 +5498,170 @@ export const DEFAULT_CLIENT_GALLERIES = [
         "title": "Matthew 20"
       }
     ]
+  },
+  {
+    "id": "tyson",
+    "clientName": "Tyson",
+    "password": "tys2027",
+    "sessionType": "Senior Portraits",
+    "date": "2026-11-07",
+    "coverImage": "/clients/tyson/IMG_0002.jpg",
+    "images": [
+      {
+        "src": "/clients/tyson/IMG_0002.jpg",
+        "full": "/clients/tyson/IMG_0002.jpg",
+        "title": "Tyson 01"
+      },
+      {
+        "src": "/clients/tyson/IMG_0004.jpg",
+        "full": "/clients/tyson/IMG_0004.jpg",
+        "title": "Tyson 02"
+      },
+      {
+        "src": "/clients/tyson/IMG_0009.jpg",
+        "full": "/clients/tyson/IMG_0009.jpg",
+        "title": "Tyson 03"
+      },
+      {
+        "src": "/clients/tyson/IMG_0011.jpg",
+        "full": "/clients/tyson/IMG_0011.jpg",
+        "title": "Tyson 04"
+      },
+      {
+        "src": "/clients/tyson/IMG_0014.jpg",
+        "full": "/clients/tyson/IMG_0014.jpg",
+        "title": "Tyson 05"
+      },
+      {
+        "src": "/clients/tyson/IMG_0018.jpg",
+        "full": "/clients/tyson/IMG_0018.jpg",
+        "title": "Tyson 06"
+      },
+      {
+        "src": "/clients/tyson/IMG_0023.jpg",
+        "full": "/clients/tyson/IMG_0023.jpg",
+        "title": "Tyson 07"
+      },
+      {
+        "src": "/clients/tyson/IMG_0026.jpg",
+        "full": "/clients/tyson/IMG_0026.jpg",
+        "title": "Tyson 08"
+      },
+      {
+        "src": "/clients/tyson/IMG_0031.jpg",
+        "full": "/clients/tyson/IMG_0031.jpg",
+        "title": "Tyson 09"
+      },
+      {
+        "src": "/clients/tyson/IMG_0033.jpg",
+        "full": "/clients/tyson/IMG_0033.jpg",
+        "title": "Tyson 10"
+      },
+      {
+        "src": "/clients/tyson/IMG_0036.jpg",
+        "full": "/clients/tyson/IMG_0036.jpg",
+        "title": "Tyson 11"
+      },
+      {
+        "src": "/clients/tyson/IMG_0038.jpg",
+        "full": "/clients/tyson/IMG_0038.jpg",
+        "title": "Tyson 12"
+      },
+      {
+        "src": "/clients/tyson/IMG_0052.jpg",
+        "full": "/clients/tyson/IMG_0052.jpg",
+        "title": "Tyson 13"
+      },
+      {
+        "src": "/clients/tyson/IMG_0063.jpg",
+        "full": "/clients/tyson/IMG_0063.jpg",
+        "title": "Tyson 14"
+      },
+      {
+        "src": "/clients/tyson/IMG_0066.jpg",
+        "full": "/clients/tyson/IMG_0066.jpg",
+        "title": "Tyson 15"
+      },
+      {
+        "src": "/clients/tyson/IMG_0069.jpg",
+        "full": "/clients/tyson/IMG_0069.jpg",
+        "title": "Tyson 16"
+      },
+      {
+        "src": "/clients/tyson/IMG_0076.jpg",
+        "full": "/clients/tyson/IMG_0076.jpg",
+        "title": "Tyson 17"
+      },
+      {
+        "src": "/clients/tyson/IMG_0081 (1).jpg",
+        "full": "/clients/tyson/IMG_0081 (1).jpg",
+        "title": "Tyson 18"
+      },
+      {
+        "src": "/clients/tyson/IMG_0081.jpg",
+        "full": "/clients/tyson/IMG_0081.jpg",
+        "title": "Tyson 19"
+      },
+      {
+        "src": "/clients/tyson/IMG_0092 (1).jpg",
+        "full": "/clients/tyson/IMG_0092 (1).jpg",
+        "title": "Tyson 20"
+      },
+      {
+        "src": "/clients/tyson/IMG_0092.jpg",
+        "full": "/clients/tyson/IMG_0092.jpg",
+        "title": "Tyson 21"
+      },
+      {
+        "src": "/clients/tyson/IMG_0097.jpg",
+        "full": "/clients/tyson/IMG_0097.jpg",
+        "title": "Tyson 22"
+      },
+      {
+        "src": "/clients/tyson/IMG_9973.jpg",
+        "full": "/clients/tyson/IMG_9973.jpg",
+        "title": "Tyson 23"
+      },
+      {
+        "src": "/clients/tyson/IMG_9978.jpg",
+        "full": "/clients/tyson/IMG_9978.jpg",
+        "title": "Tyson 24"
+      },
+      {
+        "src": "/clients/tyson/IMG_9982.jpg",
+        "full": "/clients/tyson/IMG_9982.jpg",
+        "title": "Tyson 25"
+      },
+      {
+        "src": "/clients/tyson/IMG_9987.jpg",
+        "full": "/clients/tyson/IMG_9987.jpg",
+        "title": "Tyson 26"
+      },
+      {
+        "src": "/clients/tyson/IMG_9992.jpg",
+        "full": "/clients/tyson/IMG_9992.jpg",
+        "title": "Tyson 27"
+      },
+      {
+        "src": "/clients/tyson/IMG_9993.jpg",
+        "full": "/clients/tyson/IMG_9993.jpg",
+        "title": "Tyson 28"
+      },
+      {
+        "src": "/clients/tyson/IMG_9996 (1).jpg",
+        "full": "/clients/tyson/IMG_9996 (1).jpg",
+        "title": "Tyson 29"
+      },
+      {
+        "src": "/clients/tyson/IMG_9996.jpg",
+        "full": "/clients/tyson/IMG_9996.jpg",
+        "title": "Tyson 30"
+      },
+      {
+        "src": "/clients/tyson/PurcellTyson.jpeg.jpg",
+        "full": "/clients/tyson/PurcellTyson.jpeg.jpg",
+        "title": "Tyson 31"
+      }
+    ]
   }
 ];
