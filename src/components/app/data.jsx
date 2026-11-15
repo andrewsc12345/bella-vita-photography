@@ -5663,5 +5663,115 @@ export const DEFAULT_CLIENT_GALLERIES = [
         "title": "Tyson 31"
       }
     ]
+  },
+  {
+    "id": "wilkins",
+    "clientName": "Wilkins",
+    "password": "wilk26",
+    "sessionType": "Family Session",
+    "date": "2026-11-15",
+    "coverImage": "/clients/wilkins/IMG_0115.jpg",
+    "images": [
+      {
+        "src": "/clients/wilkins/IMG_0115.jpg",
+        "full": "/clients/wilkins/IMG_0115.jpg",
+        "title": "Wilkins 01"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0118.jpg",
+        "full": "/clients/wilkins/IMG_0118.jpg",
+        "title": "Wilkins 02"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0120.jpg",
+        "full": "/clients/wilkins/IMG_0120.jpg",
+        "title": "Wilkins 03"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0124.jpg",
+        "full": "/clients/wilkins/IMG_0124.jpg",
+        "title": "Wilkins 04"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0128.jpg",
+        "full": "/clients/wilkins/IMG_0128.jpg",
+        "title": "Wilkins 05"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0129.jpg",
+        "full": "/clients/wilkins/IMG_0129.jpg",
+        "title": "Wilkins 06"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0133.jpg",
+        "full": "/clients/wilkins/IMG_0133.jpg",
+        "title": "Wilkins 07"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0134.jpg",
+        "full": "/clients/wilkins/IMG_0134.jpg",
+        "title": "Wilkins 08"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0137.jpg",
+        "full": "/clients/wilkins/IMG_0137.jpg",
+        "title": "Wilkins 09"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0138.jpg",
+        "full": "/clients/wilkins/IMG_0138.jpg",
+        "title": "Wilkins 10"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0140.jpg",
+        "full": "/clients/wilkins/IMG_0140.jpg",
+        "title": "Wilkins 11"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0142.jpg",
+        "full": "/clients/wilkins/IMG_0142.jpg",
+        "title": "Wilkins 12"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0147.jpg",
+        "full": "/clients/wilkins/IMG_0147.jpg",
+        "title": "Wilkins 13"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0152.jpg",
+        "full": "/clients/wilkins/IMG_0152.jpg",
+        "title": "Wilkins 14"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0154.jpg",
+        "full": "/clients/wilkins/IMG_0154.jpg",
+        "title": "Wilkins 15"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0156.jpg",
+        "full": "/clients/wilkins/IMG_0156.jpg",
+        "title": "Wilkins 16"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0158.jpg",
+        "full": "/clients/wilkins/IMG_0158.jpg",
+        "title": "Wilkins 17"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0164.jpg",
+        "full": "/clients/wilkins/IMG_0164.jpg",
+        "title": "Wilkins 18"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0169.jpg",
+        "full": "/clients/wilkins/IMG_0169.jpg",
+        "title": "Wilkins 19"
+      },
+      {
+        "src": "/clients/wilkins/IMG_0174.jpg",
+        "full": "/clients/wilkins/IMG_0174.jpg",
+        "title": "Wilkins 20"
+      }
+    ]
   }
 ];
