@@ -5773,5 +5773,135 @@ export const DEFAULT_CLIENT_GALLERIES = [
         "title": "Wilkins 20"
       }
     ]
+  },
+  {
+    "id": "wade",
+    "clientName": "Wade",
+    "password": "wadefam26",
+    "sessionType": "Family Session",
+    "date": "2026-12-06",
+    "coverImage": "/clients/wade/untitled (1 of 35).jpg",
+    "images": [
+      {
+        "src": "/clients/wade/untitled (1 of 35).jpg",
+        "full": "/clients/wade/untitled (1 of 35).jpg",
+        "title": "Wade 01"
+      },
+      {
+        "src": "/clients/wade/untitled (1 of 8).jpg",
+        "full": "/clients/wade/untitled (1 of 8).jpg",
+        "title": "Wade 02"
+      },
+      {
+        "src": "/clients/wade/untitled (11 of 35).jpg",
+        "full": "/clients/wade/untitled (11 of 35).jpg",
+        "title": "Wade 03"
+      },
+      {
+        "src": "/clients/wade/untitled (12 of 35).jpg",
+        "full": "/clients/wade/untitled (12 of 35).jpg",
+        "title": "Wade 04"
+      },
+      {
+        "src": "/clients/wade/untitled (16 of 35).jpg",
+        "full": "/clients/wade/untitled (16 of 35).jpg",
+        "title": "Wade 05"
+      },
+      {
+        "src": "/clients/wade/untitled (17 of 35).jpg",
+        "full": "/clients/wade/untitled (17 of 35).jpg",
+        "title": "Wade 06"
+      },
+      {
+        "src": "/clients/wade/untitled (18 of 35).jpg",
+        "full": "/clients/wade/untitled (18 of 35).jpg",
+        "title": "Wade 07"
+      },
+      {
+        "src": "/clients/wade/untitled (19 of 35).jpg",
+        "full": "/clients/wade/untitled (19 of 35).jpg",
+        "title": "Wade 08"
+      },
+      {
+        "src": "/clients/wade/untitled (2 of 8).jpg",
+        "full": "/clients/wade/untitled (2 of 8).jpg",
+        "title": "Wade 09"
+      },
+      {
+        "src": "/clients/wade/untitled (22 of 35).jpg",
+        "full": "/clients/wade/untitled (22 of 35).jpg",
+        "title": "Wade 10"
+      },
+      {
+        "src": "/clients/wade/untitled (24 of 35).jpg",
+        "full": "/clients/wade/untitled (24 of 35).jpg",
+        "title": "Wade 11"
+      },
+      {
+        "src": "/clients/wade/untitled (28 of 35).jpg",
+        "full": "/clients/wade/untitled (28 of 35).jpg",
+        "title": "Wade 12"
+      },
+      {
+        "src": "/clients/wade/untitled (29 of 35).jpg",
+        "full": "/clients/wade/untitled (29 of 35).jpg",
+        "title": "Wade 13"
+      },
+      {
+        "src": "/clients/wade/untitled (3 of 35).jpg",
+        "full": "/clients/wade/untitled (3 of 35).jpg",
+        "title": "Wade 14"
+      },
+      {
+        "src": "/clients/wade/untitled (3 of 8).jpg",
+        "full": "/clients/wade/untitled (3 of 8).jpg",
+        "title": "Wade 15"
+      },
+      {
+        "src": "/clients/wade/untitled (31 of 35).jpg",
+        "full": "/clients/wade/untitled (31 of 35).jpg",
+        "title": "Wade 16"
+      },
+      {
+        "src": "/clients/wade/untitled (4 of 8).jpg",
+        "full": "/clients/wade/untitled (4 of 8).jpg",
+        "title": "Wade 17"
+      },
+      {
+        "src": "/clients/wade/untitled (5 of 35).jpg",
+        "full": "/clients/wade/untitled (5 of 35).jpg",
+        "title": "Wade 18"
+      },
+      {
+        "src": "/clients/wade/untitled (5 of 8).jpg",
+        "full": "/clients/wade/untitled (5 of 8).jpg",
+        "title": "Wade 19"
+      },
+      {
+        "src": "/clients/wade/untitled (6 of 35).jpg",
+        "full": "/clients/wade/untitled (6 of 35).jpg",
+        "title": "Wade 20"
+      },
+      {
+        "src": "/clients/wade/untitled (6 of 8).jpg",
+        "full": "/clients/wade/untitled (6 of 8).jpg",
+        "title": "Wade 21"
+      },
+      {
+        "src": "/clients/wade/untitled (7 of 8).jpg",
+        "full": "/clients/wade/untitled (7 of 8).jpg",
+        "title": "Wade 22"
+      },
+      {
+        "src": "/clients/wade/untitled (8 of 8).jpg",
+        "full": "/clients/wade/untitled (8 of 8).jpg",
+        "title": "Wade 23"
+      },
+      {
+        "src": "/clients/wade/untitled (9 of 35).jpg",
+        "full": "/clients/wade/untitled (9 of 35).jpg",
+        "title": "Wade 24"
+      }
+    ]
   }
 ];
