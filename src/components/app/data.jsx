@@ -5903,5 +5903,150 @@ export const DEFAULT_CLIENT_GALLERIES = [
         "title": "Wade 24"
       }
     ]
+  },
+  {
+    "id": "polk",
+    "clientName": "Polk",
+    "password": "alizpolk",
+    "sessionType": "Wedding",
+    "date": "2026-12-18",
+    "coverImage": "/clients/polk/IMG_0394.jpg",
+    "images": [
+      {
+        "src": "/clients/polk/IMG_0394.jpg",
+        "full": "/clients/polk/IMG_0394.jpg",
+        "title": "Polk 01"
+      },
+      {
+        "src": "/clients/polk/IMG_0395.jpg",
+        "full": "/clients/polk/IMG_0395.jpg",
+        "title": "Polk 02"
+      },
+      {
+        "src": "/clients/polk/IMG_0399.jpg",
+        "full": "/clients/polk/IMG_0399.jpg",
+        "title": "Polk 03"
+      },
+      {
+        "src": "/clients/polk/IMG_0401.jpg",
+        "full": "/clients/polk/IMG_0401.jpg",
+        "title": "Polk 04"
+      },
+      {
+        "src": "/clients/polk/IMG_0403.jpg",
+        "full": "/clients/polk/IMG_0403.jpg",
+        "title": "Polk 05"
+      },
+      {
+        "src": "/clients/polk/IMG_0406.jpg",
+        "full": "/clients/polk/IMG_0406.jpg",
+        "title": "Polk 06"
+      },
+      {
+        "src": "/clients/polk/IMG_0409.jpg",
+        "full": "/clients/polk/IMG_0409.jpg",
+        "title": "Polk 07"
+      },
+      {
+        "src": "/clients/polk/IMG_0412.jpg",
+        "full": "/clients/polk/IMG_0412.jpg",
+        "title": "Polk 08"
+      },
+      {
+        "src": "/clients/polk/IMG_0415.jpg",
+        "full": "/clients/polk/IMG_0415.jpg",
+        "title": "Polk 09"
+      },
+      {
+        "src": "/clients/polk/IMG_0421.jpg",
+        "full": "/clients/polk/IMG_0421.jpg",
+        "title": "Polk 10"
+      },
+      {
+        "src": "/clients/polk/IMG_0423.jpg",
+        "full": "/clients/polk/IMG_0423.jpg",
+        "title": "Polk 11"
+      },
+      {
+        "src": "/clients/polk/IMG_0426.jpg",
+        "full": "/clients/polk/IMG_0426.jpg",
+        "title": "Polk 12"
+      },
+      {
+        "src": "/clients/polk/IMG_0427.jpg",
+        "full": "/clients/polk/IMG_0427.jpg",
+        "title": "Polk 13"
+      },
+      {
+        "src": "/clients/polk/IMG_0434.jpg",
+        "full": "/clients/polk/IMG_0434.jpg",
+        "title": "Polk 14"
+      },
+      {
+        "src": "/clients/polk/IMG_0441.jpg",
+        "full": "/clients/polk/IMG_0441.jpg",
+        "title": "Polk 15"
+      },
+      {
+        "src": "/clients/polk/IMG_0452.jpg",
+        "full": "/clients/polk/IMG_0452.jpg",
+        "title": "Polk 16"
+      },
+      {
+        "src": "/clients/polk/IMG_0456.jpg",
+        "full": "/clients/polk/IMG_0456.jpg",
+        "title": "Polk 17"
+      },
+      {
+        "src": "/clients/polk/IMG_0459.jpg",
+        "full": "/clients/polk/IMG_0459.jpg",
+        "title": "Polk 18"
+      },
+      {
+        "src": "/clients/polk/IMG_0461.jpg",
+        "full": "/clients/polk/IMG_0461.jpg",
+        "title": "Polk 19"
+      },
+      {
+        "src": "/clients/polk/IMG_0465.jpg",
+        "full": "/clients/polk/IMG_0465.jpg",
+        "title": "Polk 20"
+      },
+      {
+        "src": "/clients/polk/IMG_0468.jpg",
+        "full": "/clients/polk/IMG_0468.jpg",
+        "title": "Polk 21"
+      },
+      {
+        "src": "/clients/polk/IMG_0471.jpg",
+        "full": "/clients/polk/IMG_0471.jpg",
+        "title": "Polk 22"
+      },
+      {
+        "src": "/clients/polk/IMG_0477.jpg",
+        "full": "/clients/polk/IMG_0477.jpg",
+        "title": "Polk 23"
+      },
+      {
+        "src": "/clients/polk/IMG_0478.jpg",
+        "full": "/clients/polk/IMG_0478.jpg",
+        "title": "Polk 24"
+      },
+      {
+        "src": "/clients/polk/IMG_0482.jpg",
+        "full": "/clients/polk/IMG_0482.jpg",
+        "title": "Polk 25"
+      },
+      {
+        "src": "/clients/polk/IMG_0492.jpg",
+        "full": "/clients/polk/IMG_0492.jpg",
+        "title": "Polk 26"
+      },
+      {
+        "src": "/clients/polk/IMG_0494.jpg",
+        "full": "/clients/polk/IMG_0494.jpg",
+        "title": "Polk 27"
+      }
+    ]
   }
 ];
